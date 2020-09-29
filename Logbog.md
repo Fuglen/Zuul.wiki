@@ -1,6 +1,7 @@
 Tirsdag - Vejledermøde
 
 **Sted:** Studiezone 1, gruppelokale
+
 **Tidspunkt:** 08:00 - 14:00
 **Forberedelse:** Aktivitet 05 og 06
 **Dagsorden: ** Gennemgang af gruppekontrakt med Henrik
