@@ -20,7 +20,7 @@ Hvilke metoder vil vi bruge?
 
 **Referat:** Udarbejdelse af projektgrundlag samt problemformulering, valg af verdensmål, få spillet til at køre samt oprettelse af Git repository.
 
-## Uge 40
+## Uge 41
 ## Tirsdag 06.10.2020 - Vejledermøde (Fremlæggelse af posterplakat)
 
 **Sted:** Studiezone 1, gruppelokale
