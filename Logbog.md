@@ -35,3 +35,19 @@ Hvilke metoder vil vi bruge?
 
 **Referat:** 
 Vi fik opdateret vores plakat, snakket med Henrik og stillede ham nogle gode spørgsmål.
+
+## Uge 43
+### Tirsdag 20.10.2020 - Vejledermøde
+
+**Sted:** Studiezone 1, gruppelokale
+
+**Tidspunkt:** 08:00 - 14:00
+
+**Forberedelse:** Ingen forberedelse på grund af efterårsferie
+
+**Dagsorden:** Design (brainstorm)
+UML diagrammer
+
+**Tilstede:** Nicklas, Jeppe, (Sharmarke skulle til møde), Simon, Kasper
+
+**Referat:** Der blev lavet en brainstorm med ideer til design samt et CRC kort og UML diagram.
