@@ -51,3 +51,33 @@ UML diagrammer
 **Tilstede:** Nicklas, Jeppe, (Sharmarke skulle til møde), Simon, Kasper
 
 **Referat:** Der blev lavet en brainstorm med ideer til design samt et CRC kort og UML diagram.
+
+## Uge 44
+### Tirsdag 27-10-2020 - Vejledermøde
+
+**Sted:** Studiezone 1, gruppelokale
+
+**Tidspunkt:** 08:00 - 14:00
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+
+**Tilstede:** Nicklas, Jeppe, Sharmarke(syg), Simon, Kasper
+
+**Referat:** Fortsatte på UML diagrammer og krav
+
+## Uge 45
+### Tirsdag 03-11-2020 - Vejledermøde
+
+**Sted:** Studiezone 1, gruppelokale
+
+**Tidspunkt:** 08:00 - 14:00
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+
+**Tilstede:** Nicklas, Jeppe, Sharmarke, Simon, Kasper
+
+**Referat:** Vi diskuterede hvor frustreret vi er over GitKraken, overvejer at bruge en anden Git klient. Vi fik kodet en del i dag.
