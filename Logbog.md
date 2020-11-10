@@ -81,3 +81,18 @@ UML diagrammer
 **Tilstede:** Nicklas, Jeppe, Sharmarke, Simon, Kasper
 
 **Referat:** Vi diskuterede hvor frustreret vi er over GitKraken, overvejer at bruge en anden Git klient. Vi fik kodet en del i dag.
+
+## Uge 46
+### Tirsdag 10-11-2020 - Vejledermøde
+
+**Sted:** Lokale U175(Fremlæggelse), Studiezone 1 gruppelokale
+
+**Tidspunkt:** 08:00 - 14:00
+
+**Forberedelse:** 
+
+**Dagsorden:** Fremlæggelse af projekt og vise hvad vi har indtil videre. Tage vores feedback med til diskussion i vores gruppelokale.
+
+**Tilstede:** Nicklas, Jeppe, Sharmarke(?), Simon, Kasper(Sov over sig)
+
+**Referat:** Fremlæggelsen gik godt, vi fik vist hvad vi har af ideer og fået lidt feedback vi kan bygge videre på. 
