@@ -111,3 +111,18 @@ UML diagrammer
 **Tilstede:** Nicklas, Jeppe(Forsinket), Sharmarke(Jobsamtale), Simon, Kasper
 
 **Referat:** Nicklas, Kasper og Simon snakkede lidt med vejleder om det med at implementere JavaFX og stille nogle enkelte spørgsmål.
+
+## Uge 48
+### Tirsdag 24-11-2020 - Vejledermøde
+
+**Sted:** Studiezone 1, gruppelokale
+
+**Tidspunkt:** 08:00 - 13:00
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+
+**Tilstede:** Nicklas, Jeppe, Sharmarke(?), Simon(Sov over sig), Kasper
+
+**Referat:** Vi fik kodet lidt, pull requests og merges. Jeppe fik skrevet en side i analysen. 
