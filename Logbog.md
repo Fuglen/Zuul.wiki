@@ -126,3 +126,18 @@ UML diagrammer
 **Tilstede:** Nicklas, Jeppe, Sharmarke(?), Simon(Sov over sig), Kasper
 
 **Referat:** Vi fik kodet lidt, pull requests og merges. Jeppe fik skrevet en side i analysen. 
+
+## Uge 48
+### Tirsdag 01-12-2020 - Vejledermøde
+
+**Sted:** Studiezone 1, gruppelokale
+
+**Tidspunkt:** 08:00 - 12:00 (Stormøde med Lone)
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+
+**Tilstede:** Nicklas(Forsinket), Jeppe, Sharmarke(?), Simon, Kasper(Forsinket)
+
+**Referat:** Simon/Kasper fik udviklet på NPC klassen og Nicklas/Jeppe fik arbejdet videre med JavaFX samt arkitektur.
