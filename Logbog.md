@@ -127,7 +127,7 @@ UML diagrammer
 
 **Referat:** Vi fik kodet lidt, pull requests og merges. Jeppe fik skrevet en side i analysen. 
 
-## Uge 48
+## Uge 49
 ### Tirsdag 01-12-2020 - Vejledermøde
 
 **Sted:** Studiezone 1, gruppelokale
