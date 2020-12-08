@@ -141,3 +141,18 @@ UML diagrammer
 **Tilstede:** Nicklas(Forsinket), Jeppe, Sharmarke(?), Simon, Kasper(Forsinket)
 
 **Referat:** Simon/Kasper fik udviklet på NPC klassen og Nicklas/Jeppe fik arbejdet videre med JavaFX samt arkitektur.
+
+## Uge 50
+### Tirsdag 08-12-2020 - Vejledermøde
+
+**Sted:** Studiezone 1, gruppelokale
+
+**Tidspunkt:** 08:00 - 14:00
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+
+**Tilstede:** Nicklas, Jeppe, Sharmarke(?), Simon, Kasper
+
+**Referat:** Vi har alle arbejdet på vores branches og fået dem merged med Dev, det hele virker men der er stadig meget der skal laves.
