@@ -93,7 +93,7 @@ UML diagrammer
 
 **Dagsorden:** Fremlæggelse af projekt og vise hvad vi har indtil videre. Tage vores feedback med til diskussion i vores gruppelokale.
 
-**Tilstede:** Nicklas, Jeppe, Sharmarke(?), Simon, Kasper(Sov over sig)
+**Tilstede:** Nicklas, Jeppe, Sharmarke(?), Simon, Kasper(Forsinket)
 
 **Referat:** Fremlæggelsen gik godt, vi fik vist hvad vi har af ideer og fået lidt feedback vi kan bygge videre på. 
 
@@ -123,7 +123,7 @@ UML diagrammer
 
 **Dagsorden:** 
 
-**Tilstede:** Nicklas, Jeppe, Sharmarke(?), Simon(Sov over sig), Kasper
+**Tilstede:** Nicklas, Jeppe, Sharmarke(?), Simon(Forsinket), Kasper
 
 **Referat:** Vi fik kodet lidt, pull requests og merges. Jeppe fik skrevet en side i analysen. 
 
