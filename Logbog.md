@@ -156,3 +156,18 @@ UML diagrammer
 **Tilstede:** Nicklas, Jeppe, Sharmarke(?), Simon, Kasper
 
 **Referat:** Vi har alle arbejdet på vores branches og fået dem merged med Dev, det hele virker men der er stadig meget der skal laves.
+
+## Uge 51
+### Tirsdag 15.12.2020 - Vejledermøde
+
+**Sted:** Hjemmefra, Zoom
+
+**Tidspunkt:** 10:00 - 14:00
+
+**Forberedelse:** Vi lavede nogle spørgsmål dagen før vi ville stille vejleder
+
+**Dagsorden:** Stille spørgsmålene
+
+**Tilstede:** Nicklas, Jeppe, Simon, Kasper
+
+**Referat:** Vi fik stillet vores spørgsmål og endda flere, fik nogle gode svar.
