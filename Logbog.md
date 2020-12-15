@@ -147,7 +147,7 @@ UML diagrammer
 
 **Sted:** Studiezone 1, gruppelokale
 
-**Tidspunkt:** 08:00 - 14:00
+**Tidspunkt:** 08:00 - 18:30
 
 **Forberedelse:** 
 
@@ -162,7 +162,7 @@ UML diagrammer
 
 **Sted:** Hjemmefra, Zoom
 
-**Tidspunkt:** 10:00 - 14:00
+**Tidspunkt:** 10:00 - 16:00
 
 **Forberedelse:** Vi lavede nogle spørgsmål dagen før vi ville stille vejleder
 
